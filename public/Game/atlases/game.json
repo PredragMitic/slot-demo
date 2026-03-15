@@ -1,0 +1,116 @@
+{"frames": {
+
+"Bar.png":
+{
+	"frame": {"x":5,"y":5,"w":256,"h":256},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":256},
+	"sourceSize": {"w":256,"h":256}
+},
+"Bell.png":
+{
+	"frame": {"x":266,"y":5,"w":256,"h":256},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":256},
+	"sourceSize": {"w":256,"h":256}
+},
+"BetField.png":
+{
+	"frame": {"x":527,"y":266,"w":518,"h":518},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":518},
+	"sourceSize": {"w":518,"h":518}
+},
+"Cherry.png":
+{
+	"frame": {"x":527,"y":5,"w":256,"h":256},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":256},
+	"sourceSize": {"w":256,"h":256}
+},
+"Diamond.png":
+{
+	"frame": {"x":788,"y":5,"w":256,"h":256},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":256},
+	"sourceSize": {"w":256,"h":256}
+},
+"Lemon.png":
+{
+	"frame": {"x":1049,"y":5,"w":256,"h":256},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":256},
+	"sourceSize": {"w":256,"h":256}
+},
+"Plum.png":
+{
+	"frame": {"x":1310,"y":5,"w":256,"h":256},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":256},
+	"sourceSize": {"w":256,"h":256}
+},
+"ReelFrame.png":
+{
+	"frame": {"x":547,"y":789,"w":1024,"h":1024},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1024,"h":1024},
+	"sourceSize": {"w":1024,"h":1024}
+},
+"ReelSeperator.png":
+{
+	"frame": {"x":528,"y":789,"w":14,"h":746},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":14,"h":746},
+	"sourceSize": {"w":14,"h":746}
+},
+"Seven.png":
+{
+	"frame": {"x":5,"y":266,"w":256,"h":256},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":256},
+	"sourceSize": {"w":256,"h":256}
+},
+"SpinButton.png":
+{
+	"frame": {"x":1050,"y":266,"w":518,"h":518},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":518},
+	"sourceSize": {"w":518,"h":518}
+},
+"Wild.png":
+{
+	"frame": {"x":266,"y":266,"w":256,"h":256},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":256,"h":256},
+	"sourceSize": {"w":256,"h":256}
+},
+"WinField.png":
+{
+	"frame": {"x":5,"y":789,"w":518,"h":518},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":518,"h":518},
+	"sourceSize": {"w":518,"h":518}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "game.png",
+	"format": "RGBA8888",
+	"size": {"w":1576,"h":1818},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:d08008216eb6d549387d22c6a2280564:ab147c909ebdffbf05f5c97d4c78b556:fc2835210f98bae8e8c1b7f0a84c9321$"
+}
+}

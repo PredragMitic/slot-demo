@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "PixelifySans-Bold"; /* set name */
+  src: url(./public/UI/PixelifySans-Bold.ttf); /* url of the font */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #000;
+  overflow: hidden;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  /* box-shadow: inset 0 0 5px grey; */
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: white;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  /* background: #071321a8; */
+  background: white;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#preloder {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  background: linear-gradient(#444, #000);
+}
+
+.logo {
+  width: 50vw;
+  max-width: 50vh;
+}
+
+/* HTML: <div class="loader"></div> */
+.loader {
+  margin-top: -20vh;
+  width: 120px;
+  height: 20px;
+  background: linear-gradient(#05f 0 0) 0/0% no-repeat #ddd;
+  background-size: 0%;
+}

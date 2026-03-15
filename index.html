@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="preload"
+      href="public/UI/PixelifySans-Bold.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin="anonymous"
+    />
+
+    <link rel="prefetch" type="image" href="/public/UI/Loading/logo.png" />
+    <link rel="stylesheet" href="index.css" />
+
+    <title>Slot</title>
+  </head>
+
+  <body>
+    <div id="game"></div>
+    <div id="preloder">
+      <img class="logo" src="public//Ui/Loading/logo.png" />
+      <div class="loader" id="loader"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
